@@ -11,7 +11,7 @@ Here you'll be able to understand the Andromeda's core thanks to the detailed do
 We describe every single component of the web app so you can understand what we did on a easy way.
 
 ## Architectural / Design Pattern(s)
-We use a mix of patterns. We are currently using a Component/View - Facade - State pattern as an architectural design. Therefore, We use Repository pattern to handle all the services abstractly using interfaces.
+Since Angular's default architecture design is MVW (Model - View - Whatever), We use a mix of patterns. We are currently using a Component/View - Facade - State pattern as an architectural design. Therefore, We use Repository pattern to handle all the services abstractly using interfaces.
 
 ## Core
 We use lazy-loaded components, so everything is modular and will enhance the UX's performance in a big-way.
