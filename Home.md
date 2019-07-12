@@ -15,7 +15,7 @@ Since Angular's default architecture design is MVW (Model - View - Whatever), We
 
 ## Core
 We use lazy-loaded components, so everything is modular and will enhance the UX's performance in a big-way.
-In addition, We also use AuthGuard routing along OAuth 2.0 for page authentication.
+In addition, We also use AuthGuard routing working along OAuth 2.0's powered API for page authentication.
 Clean coding is essential to the code we write, every merge request passed is using Clean Coding principles.
 
 ## Design
